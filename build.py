@@ -71,7 +71,7 @@ FOOTER = f'''<footer class="site-footer">
   </div>
 </footer>
 <a class="wa-float" href="{WA}" target="_blank" rel="noopener" aria-label="Chat with IRAM on WhatsApp">{WA_SVG}</a>
-<script src="js/main.js?v=2"></script>'''
+<script src="js/main.js?v=3"></script>'''
 
 
 def page(fname, title, desc, body):
@@ -90,7 +90,7 @@ def page(fname, title, desc, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"NGO","name":"{SITE}","alternateName":"IRAM","email":"{EMAIL}","telephone":["{PHONE1_INTL}","{PHONE2_INTL}"],"address":{{"@type":"PostalAddress","addressLocality":"Virginia","addressRegion":"Free State","addressCountry":"ZA"}},"logo":"assets/iram-emblem.webp"}}</script>
 </head>
 <body>
@@ -232,7 +232,7 @@ page("about.html",
 
 <section>
   <div class="container split">
-    <img class="hero-emblem" src="assets/iram-emblem.webp" alt="IRAM emblem" loading="lazy" width="380" height="380" style="width:min(320px,70vw)">
+    <img class="hero-emblem" src="assets/iram-emblem.webp" alt="IRAM emblem" loading="lazy" width="380" height="380" style="width:min(320px,70vw);height:min(320px,70vw)">
     <div>
       <span class="eyebrow">Our emblem</span>
       <h2>Rooted in the work of the miner</h2>
