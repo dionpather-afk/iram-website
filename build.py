@@ -366,6 +366,7 @@ page("contact.html",
       <div class="contact-item"><div class="icon">{ICON["mail"]}</div><div><strong>Email</strong><a href="mailto:{EMAIL}">{EMAIL}</a></div></div>
       <div class="contact-item"><div class="icon">{ICON["pin"]}</div><div><strong>Where we are</strong><span>Virginia, Free State, South Africa</span></div></div>
       <div class="map-wrap"><iframe title="Map of Virginia, Free State" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Virginia,%20Free%20State,%20South%20Africa&z=12&output=embed"></iframe></div>
+      <a class="btn btn-outline btn-sm" style="margin-top:1rem" href="https://www.google.com/maps/search/?api=1&query=Virginia%2C%20Free%20State%2C%20South%20Africa" target="_blank" rel="noopener">Open in Google Maps</a>
     </div>
     <div class="card">
       <h2 style="font-size:1.6rem">Send us a message</h2>
