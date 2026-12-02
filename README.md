@@ -4,6 +4,6 @@ Static site built by TLC (Talent Learn Consult). Route B (code-first): GitHub Pa
 
 - Edit page content in `build.py`, then run `python3 build.py` to regenerate the HTML pages.
 - Styles: `css/style.css`. Script (menu, WhatsApp/email enquiry form): `js/main.js`.
-- Images in `assets/` were cropped from the client's flyer; replace with high-resolution originals when supplied.
+- Images in `assets/` were cropped from the client flyer (WebP); replace with high-resolution originals when supplied.
 
 Rollback: every change is a Git commit; revert the commit to restore the previous version.

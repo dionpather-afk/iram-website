@@ -36,7 +36,7 @@ def header(active):
 <header class="site-header">
   <nav class="nav container" aria-label="Main">
     <a class="brand" href="index.html">
-      <img src="assets/iram-emblem-sm.png" alt="IRAM emblem" width="52" height="52">
+      <img src="assets/iram-emblem.webp" alt="IRAM emblem" width="52" height="52">
       <div><strong>IRAM</strong><span>Institute for Responsible Artisanal Mining</span></div>
     </a>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
@@ -48,7 +48,7 @@ def header(active):
 FOOTER = f'''<footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <a class="brand" href="index.html"><img src="assets/iram-emblem-sm.png" alt="" width="52" height="52"><div><strong>IRAM</strong><span>Institute for Responsible Artisanal Mining</span></div></a>
+      <a class="brand" href="index.html"><img src="assets/iram-emblem.webp" alt="" width="52" height="52"><div><strong>IRAM</strong><span>Institute for Responsible Artisanal Mining</span></div></a>
       <p style="margin-top:1rem">Together we can mine responsibly, protect our health, care for our environment and build stronger communities for a better tomorrow.</p>
     </div>
     <div>
@@ -85,13 +85,13 @@ def page(fname, title, desc, body):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/iram-emblem.png">
-<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta property="og:image" content="assets/iram-emblem.webp">
+<link rel="icon" href="assets/iram-emblem.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NGO","name":"{SITE}","alternateName":"IRAM","email":"{EMAIL}","telephone":["{PHONE1_INTL}","{PHONE2_INTL}"],"address":{{"@type":"PostalAddress","addressLocality":"Virginia","addressRegion":"Free State","addressCountry":"ZA"}},"logo":"assets/iram-emblem.png"}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"NGO","name":"{SITE}","alternateName":"IRAM","email":"{EMAIL}","telephone":["{PHONE1_INTL}","{PHONE2_INTL}"],"address":{{"@type":"PostalAddress","addressLocality":"Virginia","addressRegion":"Free State","addressCountry":"ZA"}},"logo":"assets/iram-emblem.webp"}}</script>
 </head>
 <body>
 {header(fname)}
@@ -136,7 +136,7 @@ page("index.html",
         <a class="btn btn-outline" href="get-involved.html">Get involved</a>
       </div>
     </div>
-    <img class="hero-emblem" src="assets/iram-emblem.png" alt="IRAM emblem: an artisanal miner panning for gold at sunset" width="380" height="380">
+    <img class="hero-emblem" src="assets/iram-emblem.webp" alt="IRAM emblem: an artisanal miner panning for gold at sunset" width="380" height="380">
   </div>
 </section>
 
@@ -156,7 +156,7 @@ page("index.html",
 
 <section class="section-alt">
   <div class="container split">
-    <figure class="photo"><img src="assets/field-day.jpg" alt="IRAM team members and miners in safety vests and hard hats at a field site" loading="lazy" width="962" height="662"><figcaption>IRAM in the field with miners and partners.</figcaption></figure>
+    <figure class="photo"><img src="assets/field-day.webp" alt="IRAM team members and miners in safety vests and hard hats at a field site" loading="lazy" width="680" height="468"><figcaption>IRAM in the field with miners and partners.</figcaption></figure>
     <div>
       <span class="eyebrow">Who we are</span>
       <h2>Responsible mining starts on the ground</h2>
@@ -212,7 +212,7 @@ page("about.html",
       <p>Many South Africans depend on artisanal mining to feed their families. Too often this work happens without safety support, with harmful chemicals such as mercury, and without a clear legal pathway.</p>
       <p>IRAM exists to change that. We bring miners, communities and partners together to promote safer gold recovery, reduce mercury use, care for the environment and support miners on the road to recognised, legal mining.</p>
     </div>
-    <figure class="photo"><img src="assets/iram-tent.jpg" alt="IRAM branded gazebo at a community field event" loading="lazy" width="780" height="570"><figcaption>An IRAM community field event.</figcaption></figure>
+    <figure class="photo"><img src="assets/iram-tent.webp" alt="IRAM branded gazebo at a community field event" loading="lazy" width="480" height="351"><figcaption>An IRAM community field event.</figcaption></figure>
   </div>
 </section>
 
@@ -232,7 +232,7 @@ page("about.html",
 
 <section>
   <div class="container split">
-    <img class="hero-emblem" src="assets/iram-emblem.png" alt="IRAM emblem" loading="lazy" width="380" height="380" style="width:min(320px,70vw)">
+    <img class="hero-emblem" src="assets/iram-emblem.webp" alt="IRAM emblem" loading="lazy" width="380" height="380" style="width:min(320px,70vw)">
     <div>
       <span class="eyebrow">Our emblem</span>
       <h2>Rooted in the work of the miner</h2>
@@ -266,7 +266,7 @@ page("our-work.html",
         <h3>2. Mercury reduction (Minamata Convention)</h3>
         <p>Mercury is often used to separate gold, and it can seriously harm people, water and soil. We support miners to reduce and move away from mercury, in line with the Minamata Convention on Mercury.</p></div>
     </div>
-    <figure class="photo"><img src="assets/field-day.jpg" alt="Miners in protective gear working at a field site" loading="lazy" width="962" height="662"><figcaption>Safety gear and responsible methods in practice.</figcaption></figure>
+    <figure class="photo"><img src="assets/field-day.webp" alt="Miners in protective gear working at a field site" loading="lazy" width="680" height="468"><figcaption>Safety gear and responsible methods in practice.</figcaption></figure>
   </div>
 </section>
 
